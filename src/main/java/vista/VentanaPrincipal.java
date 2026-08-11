@@ -38,7 +38,7 @@ public class VentanaPrincipal extends JFrame implements MenuListener {
         panelContenido.add(new PanelLogin(this::iniciarSesion), "LOGIN");
         panelContenido.add(new PanelInicio(), "INICIO");
         panelContenido.add(new PanelProductos(), "PRODUCTOS");
-        panelContenido.add(new PanelEnConstruccion("Módulo de clientes"), "CLIENTES");
+        panelContenido.add(new PanelClientes(), "CLIENTES");
         panelContenido.add(new PanelEnConstruccion("Módulo de ventas"), "VENTAS");
         add(panelContenido, BorderLayout.CENTER);
 
