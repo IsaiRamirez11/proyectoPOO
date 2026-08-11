@@ -1,0 +1,4 @@
+# Copia este archivo como database.properties y coloca tus datos locales.
+db.url=jdbc:mysql://localhost:3306/dros?useSSL=false&serverTimezone=America/Mexico_City
+db.usuario=root
+db.password=CAMBIA_ESTA_CONTRASENA
