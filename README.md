@@ -2,7 +2,7 @@
 
 Proyecto Java Swing con el mismo esquema de navegación de GameHUB: una `VentanaPrincipal`, un menú lateral y vistas intercambiables mediante `CardLayout`.
 
-El módulo terminado es **Productos y stock**. Permite registrar, consultar, seleccionar, actualizar y eliminar productos mediante MySQL. Las vistas de Clientes y Ventas son marcadores listos para que el resto del equipo agregue sus propios paneles y DAO.
+Al iniciar se muestra un acceso con los perfiles **Administrador** y **Caja**; abre la sesión de trabajo y permite cerrarla desde el menú. Las credenciales locales predeterminadas son `admin` / `admin123` y `caja` / `caja123`, editables solo en `config/database.properties`. El módulo terminado es **Productos y stock**. Permite registrar, consultar, seleccionar, actualizar y eliminar productos mediante MySQL. Las vistas de Clientes y Ventas son marcadores listos para que el resto del equipo agregue sus propios paneles y DAO.
 
 ## Estructura
 

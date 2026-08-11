@@ -1,6 +1,7 @@
 package vista;
 
 import interfaces.MenuListener;
+import modelo.Usuario;
 
 import javax.swing.BorderFactory;
 import javax.swing.Box;
@@ -17,6 +18,7 @@ import java.awt.Font;
 public class PanelMenu extends JPanel {
 
     private MenuListener listener;
+    private JLabel lblSesion;
 
     public PanelMenu() {
         inicializarComponentes();
@@ -39,6 +41,12 @@ public class PanelMenu extends JPanel {
         subtitulo.setFont(new Font("SansSerif", Font.PLAIN, 14));
         subtitulo.setAlignmentX(CENTER_ALIGNMENT);
         add(subtitulo);
+        lblSesion = new JLabel("Sin sesión");
+        lblSesion.setForeground(new Color(190, 210, 225));
+        lblSesion.setFont(new Font("SansSerif", Font.PLAIN, 12));
+        lblSesion.setAlignmentX(CENTER_ALIGNMENT);
+        add(Box.createVerticalStrut(8));
+        add(lblSesion);
         add(Box.createVerticalStrut(38));
 
         agregarBoton("Inicio", "INICIO");
@@ -46,6 +54,15 @@ public class PanelMenu extends JPanel {
         agregarBoton("Clientes (pendiente)", "CLIENTES");
         agregarBoton("Ventas (pendiente)", "VENTAS");
         add(Box.createVerticalGlue());
+
+        JButton cerrarSesion = crearBoton("Cerrar sesión");
+        cerrarSesion.addActionListener(e -> {
+            if (listener != null) {
+                listener.opcionSeleccionada("CERRAR_SESION");
+            }
+        });
+        add(cerrarSesion);
+        add(Box.createVerticalStrut(12));
 
         JButton salir = crearBoton("Salir");
         salir.addActionListener(e -> System.exit(0));
@@ -78,5 +95,9 @@ public class PanelMenu extends JPanel {
 
     public void setMenuListener(MenuListener listener) {
         this.listener = listener;
+    }
+
+    public void mostrarSesion(Usuario usuario) {
+        lblSesion.setText(usuario.getNombre() + " | " + usuario.getRol().getNombreVisible());
     }
 }
