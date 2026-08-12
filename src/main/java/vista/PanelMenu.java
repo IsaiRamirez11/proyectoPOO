@@ -52,7 +52,7 @@ public class PanelMenu extends JPanel {
         agregarBoton("Inicio", "INICIO");
         agregarBoton("Productos y stock", "PRODUCTOS");
         agregarBoton("Clientes", "CLIENTES");
-        agregarBoton("Ventas (pendiente)", "VENTAS");
+        agregarBoton("Ventas", "VENTAS");
         add(Box.createVerticalGlue());
 
         JButton cerrarSesion = crearBoton("Cerrar sesión");
