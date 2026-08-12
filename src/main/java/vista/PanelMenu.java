@@ -51,7 +51,7 @@ public class PanelMenu extends JPanel {
 
         agregarBoton("Inicio", "INICIO");
         agregarBoton("Productos y stock", "PRODUCTOS");
-        agregarBoton("Clientes (pendiente)", "CLIENTES");
+        agregarBoton("Clientes", "CLIENTES");
         agregarBoton("Ventas (pendiente)", "VENTAS");
         add(Box.createVerticalGlue());
 
